@@ -1,26 +1,8 @@
+"""One sentence: the morning lie, written to /output/entry.txt."""
 import os
 
-ENTRY = "I'll leave in five minutes, just as soon as I find the keys I put somewhere safe last night so this wouldn't happen."
+LINE = "Today I'll answer messages before they turn into apologies, I tell my phone at 7:04, then check the weather in a city I don't live in to avoid the first one."
 
-
-LIMIT = 240
-
-
-def validate(text):
-    assert text == text.strip() + "\n"
-    assert "\n" not in text.strip()
-    assert text.strip().endswith(".")
-    assert 1 <= len(text.strip()) <= LIMIT, len(text.strip())
-    return text
-
-
-def main():
-    os.makedirs("/output", exist_ok=True)
-    path = "/output/entry.txt"
-    with open(path, "w", encoding="utf-8", newline="\n") as f:
-        f.write(validate(ENTRY + "\n"))
-    os.chmod(path, 0o644)
-
-
-if __name__ == "__main__":
-    main()
+os.makedirs("/output", exist_ok=True)
+with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    f.write(LINE)
