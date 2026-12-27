@@ -1,12 +1,4 @@
-# One Sentence: The Lie You Tell Yourself Every Morning
+# One Sentence: The Lie You Tell Yourself Every Morning (r3)
 
-A standard-library Python entry for the make.fun bounty. Running `main.py`
-writes the entry sentence to `/output/entry.txt`:
-
-> I'll leave in five minutes, just as soon as I find the keys I put somewhere safe last night so this wouldn't happen.
-
-Run it with:
-
-```sh
-python3 -P -s main.py
-```
+Writes one 137-character sentence to `/output/entry.txt`.
+Run with `python3 main.py`.
